@@ -1,11 +1,11 @@
 # Stock Data API
 
-Serves US stock quotes and company news from Finnhub. No packages to install. Needs Node 22.9 or newer.
+Serves US stock quotes and company news from Finnhub. No packages to install. Needs Python 3.9 or newer.
 
 ## Run
 
     cp .env.example .env    # then put your Finnhub key in .env
-    npm start
+    python server.py
 
 ## Endpoints
 
@@ -17,7 +17,7 @@ Serves US stock quotes and company news from Finnhub. No packages to install. Ne
 
 ## Test
 
-    npm test
+    python -m unittest
 
 ## Before going public
 
